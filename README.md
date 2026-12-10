@@ -7,6 +7,7 @@ Tech I have worked with:<br>
 -C++<br>
 -Unity<br>
 -Processing<br>
+-Java<br>
 -HTML/CSS
 
 <!--
